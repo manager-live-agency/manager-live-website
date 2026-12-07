@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+
+# Replace the placeholder with the final deployed Cloudflare hostname.
+Sitemap: https://YOUR-CLOUDFLARE-DOMAIN/sitemap.xml
